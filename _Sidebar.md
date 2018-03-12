@@ -2,7 +2,7 @@
 
 [status](https://github.com/GamingSamurai/LGSM-Web/wiki/status)
 
-[installing](https://github.com/GamingSamurai/LGSM-Web/wiki/Installation)
+[installing](https://github.com/GamingSamurai/LGSM-Web/wiki/installing)
 
 [standards](https://github.com/GamingSamurai/LGSM-Web/wiki/standards)
 
