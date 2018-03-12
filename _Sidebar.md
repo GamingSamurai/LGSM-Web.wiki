@@ -1,13 +1,11 @@
+[scope](https://github.com/GamingSamurai/LGSM-Web/wiki/scope)
+
 [status](https://github.com/GamingSamurai/LGSM-Web/wiki/status)
 
 [installing](https://github.com/GamingSamurai/LGSM-Web/wiki/Installation)
 
-scope
+[standards](https://github.com/GamingSamurai/LGSM-Web/wiki/standards)
 
-updates
+[common usage](https://github.com/GamingSamurai/LGSM-Web/wiki/commonusage)
 
-standards
-
-common usage
-
-advanced usage
+[advanced usage](https://github.com/GamingSamurai/LGSM-Web/wiki/advancedusage)
