@@ -6,6 +6,6 @@
 
 [standards](https://github.com/GamingSamurai/LGSM-Web/wiki/standards)
 
-[common usage](https://github.com/GamingSamurai/LGSM-Web/wiki/commonusage)
+[common usage](https://github.com/GamingSamurai/LGSM-Web/wiki/common-usage)
 
-[advanced usage](https://github.com/GamingSamurai/LGSM-Web/wiki/advancedusage)
+[advanced usage](https://github.com/GamingSamurai/LGSM-Web/wiki/advanced-usage)
