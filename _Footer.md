@@ -1,1 +1,1 @@
-custom footer goes here
+This project was forked from [LGSM-Web](https://github.com/JimTR/LGSM-Web) and is intended to work with [LGSM](https://github.com/GameServerManagers/LinuxGSM)
