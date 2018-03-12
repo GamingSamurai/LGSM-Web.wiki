@@ -1,7 +1,11 @@
 [installing](https://github.com/GamingSamurai/LGSM-Web/wiki/Installation)
 
-how
+scope
 
-this
+updates
 
-works
+standards
+
+common usage
+
+advanced usage
