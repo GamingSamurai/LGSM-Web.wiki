@@ -1,9 +1,9 @@
 # Scoping Doc
 
 ## Goals
-Complete discovery of project as-is from origin source.
-Provide a secure web-based GUI for LGSM, capable of interacting with LGSM for all game servers that it supports.
-Ensure abstraction in such a manner as to allow for a variety of configurations and simple themes.
+Complete discovery of project as-is from origin source.  
+Provide a secure web-based GUI for LGSM, capable of interacting with LGSM for all game servers that it supports.  
+Ensure abstraction in such a manner as to allow for a variety of configurations and simple themes.  
 
 ## Project Objectives
 * Clean current code base (Consistent formatting, update libraries, etc.)
