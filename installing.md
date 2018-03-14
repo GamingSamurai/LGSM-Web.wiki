@@ -1,5 +1,6 @@
 # Installing the system
-_**Please Note** The Github branch will not fully reflect the development branch, especially through early development cycles. If you would like to fully contribute to the development of this project, please contact zeus@gamingsamurai.com_  
+_**Please Note** The Github branch will not fully reflect the development branch, especially through early development cycles. If you would like to fully contribute to the development of this project, please contact zeus@gamingsamurai.com_
+
 **Get the files**  
 Go [here](https://github.com/GamingSamurai/LGSM-Web) and on the right click "Clone or download". Choose Download zip. Extract the folder to the appropriate place. In most cases this will be a folder on your web server.  
 **wget the files**  
