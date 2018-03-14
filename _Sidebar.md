@@ -4,7 +4,9 @@
 
 [standards](https://github.com/GamingSamurai/LGSM-Web/wiki/standards)
 
-[installing](https://github.com/GamingSamurai/LGSM-Web/wiki/installing)
+[installing](https://github.com/GamingSamurai/LGSM-Web/wiki/installing)  
+  * [basic]  
+  * [advanced]  
 
 [common usage](https://github.com/GamingSamurai/LGSM-Web/wiki/common-usage)
 
