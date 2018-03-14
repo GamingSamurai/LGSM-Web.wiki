@@ -2,17 +2,16 @@
 
 usage `[type], [standard], [enforcement] `
 
-ex: indents, double space as indent, strict
-
-ex: wiki, don't be too cheeky, medium
+ex: formatting, avoid single line functions when possible, low  
+ex: casing, prefer camelCasing over underscore_usage except where logical for PHP, high  
+ex: wiki, don't be too cheeky, none
 
 ## project
 
 
 
 ## code
-IDE, Netbeans, Recommended
-
+IDE, Netbeans, recommended  
 indents, double space, strict
 
 ## documentation
