@@ -24,5 +24,3 @@ Ensure abstraction in such a manner as to allow for a variety of configurations 
 8. Development and Improvement
 9. Testing
 10. v1.0 Release - remote web server supporting multiple game hosts, third major origin/master merge
-
-## Tasks
