@@ -1,5 +1,5 @@
 # Installing the system
-_**Please Note** The Github branch will not fully reflect the development branch, especially through early development cycles. If you would like to fully contribute to the development of this project, please contact zeus@gamingsamurai.com_
+_**Please Note** The Github branch will not fully reflect the development branch, especially through early development cycles. If you would like to fully contribute to the development of this project, please contact zeus@gamingsamurai.com_  
 **Considerations**  
 These procedures will presume that you already have, at least, FTP access to your Linux server. Advanced procedures presume that you at least have SSH access to the Linux server(s).
 
