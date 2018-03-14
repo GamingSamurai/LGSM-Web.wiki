@@ -1,5 +1,7 @@
 # Installing the system
 _**Please Note** The Github branch will not fully reflect the development branch, especially through early development cycles. If you would like to fully contribute to the development of this project, please contact zeus@gamingsamurai.com_
+**Considerations**  
+These procedures will presume that you already have, at least, FTP access to your Linux server. Advanced procedures presume that you at least have SSH access to the Linux server(s).
 
 **Get the files**  
 Go [here](https://github.com/GamingSamurai/LGSM-Web) and on the right click "Clone or download". Choose Download zip. Extract the folder to the appropriate place. In most cases this will be a folder on your web server.  
