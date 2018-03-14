@@ -2,12 +2,9 @@
 Current [TODO](https://github.com/GamingSamurai/LGSM-Web/projects)
 
 ## Discovery Phase
-There is now a Github wiki for this project
-
 We are currently in the discovery phase of the project. 
+Focus is currently on putting enough data into the database to ensure the GUI runs along with base functionality. This involves testing and commenting the code, understanding the db classes and entering proper data into the database. Much of the data is currently being fudged, so to speak.
 
-The database has no relational data. we should begin to remedy this asap.
-
-The files in the /remote directory are absolutely meant to interface with the LGSM scripts. let's see if we can't get this running asap.
-
+### Notes on current discoveries
+The files in the /remote directory are absolutely meant to interface with the LGSM scripts. let's see if we can't get this running asap.  
 This tool seems to be intended to use steam authorization, with a key that is configured in the settings file. We should get our own key?
