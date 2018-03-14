@@ -26,7 +26,7 @@ To 'install'
 _**Note:** While using a remote server is possible (if I understand the original intent), this option will be explored later. It appears that if a remote game server is used then that server should require the included directory named 'remote'_
 ### For Developers
 TBD
-## For Staging
+### For Staging
 TBD
-## For Production
+### For Production
 TBD
