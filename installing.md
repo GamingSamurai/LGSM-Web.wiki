@@ -1,30 +1,28 @@
 # Installing the system
 _**Please Note** The Github branch will not fully reflect the development branch, especially through early development cycles. If you would like to fully contribute to the development of this project, please contact zeus@gamingsamurai.com_
-
 **Get the files**
 Go [here](https://github.com/GamingSamurai/LGSM-Web) and on the right click "Clone or download". Choose Download zip. Extract the folder to the appropriate place. In most cases this will be a folder on your web server.
-
 **wget the files**
 `wget https://github.com/GamingSamurai/LGSM-Web/archive/master.zip`
-
 **Git the files**
 `git pull https://github.com/GamingSamurai/LGSM-Web.git`
-
-
-
 ## Basic Install
-
 ### Web Interface
-Install instructions here
-
+Install instructions stub
 ### Command Line Interface
-Install instructions here
-
-## Dev
+Install instructions stub
+## Advanced Install
+To 'install'  
+**Database**
+1. Create a new DB
+2. Configure the appropriate fields in includes/config.php to 
+3. Run database.sql (TODO: add default "starter" data to DB)configure connection to the new DB
+**Site**
+1. Site settings should be done from the CP according to notes in the settings file, but for now settings are being modified directly in includes/settings.php  
+While using a remote server is possible (if I understand the original intent), this option will be explored later. It appears that if a remote game server is used then that server should require the included directory named 'remote'
+### For Developers
 TBD
-
-## Staging
+## For Staging
 TBD
-
-## Production
+## For Production
 TBD
