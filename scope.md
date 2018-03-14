@@ -17,12 +17,12 @@ Ensure abstraction in such a manner as to allow for a variety of configurations 
 1. Discovery
 2. Development
 3. Testing
-4. Alpha Release - single machine function.
+4. Alpha Release - single machine function, first major origin/master merge
 5. Development and Improvement
 6. Testing
-7. Beta Release - remote web server.
+7. Beta Release - remote web server, second major origin/master merge
 8. Development and Improvement
 9. Testing
-10. v1.0 Release - remote web server supporting multiple game hosts.
+10. v1.0 Release - remote web server supporting multiple game hosts, third major origin/master merge
 
 ## Tasks
