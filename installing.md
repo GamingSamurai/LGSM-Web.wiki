@@ -4,7 +4,7 @@ _**Please Note** The Github branch will not fully reflect the development branch
 These procedures will presume that you already have, at least, FTP access to your Linux server. Advanced procedures presume that you at least have SSH access to the Linux server(s).
 
 **Get the files**  
-Go [here](https://github.com/GamingSamurai/LGSM-Web) and on the right click "Clone or download". Choose Download zip. Extract the folder to the appropriate place. In most cases this will be a folder on your web server.  
+Go [here](https://github.com/GamingSamurai/LGSM-Web) and click the "Clone or download" button on the right side of the page. Choose the "Download zip" option. Extract the folder to the appropriate place. In most cases this will be a folder on the server or on your local computer for upload to the server.  
 **wget the files**  
 `wget https://github.com/GamingSamurai/LGSM-Web/archive/master.zip`  
 **Git the files**  
