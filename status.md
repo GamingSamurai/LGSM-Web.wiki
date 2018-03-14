@@ -1,5 +1,5 @@
 # Official Project Status
-Current [TODO](https://github.com/GamingSamurai/LGSM-Web/wiki/TODO)
+Current [TODO](https://github.com/GamingSamurai/LGSM-Web/projects)
 
 ## Discovery Phase
 There is now a Github wiki for this project
