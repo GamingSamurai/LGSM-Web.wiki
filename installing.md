@@ -20,7 +20,8 @@ To 'install'
 3. Run database.sql (TODO: add default "starter" data to DB)
 **Site**
 1. Site settings should be done from the CP according to notes in the settings file, but for now settings are being modified directly in includes/settings.php  
-While using a remote server is possible (if I understand the original intent), this option will be explored later. It appears that if a remote game server is used then that server should require the included directory named 'remote'
+
+_**Note:** While using a remote server is possible (if I understand the original intent), this option will be explored later. It appears that if a remote game server is used then that server should require the included directory named 'remote'_
 ### For Developers
 TBD
 ## For Staging
