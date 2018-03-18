@@ -2,6 +2,9 @@
 [TODO](https://github.com/GamingSamurai/LGSM-Web/projects)  
 [Latest commits](https://github.com/GamingSamurai/LGSM-Web/commits/master)
 
+## DEAD
+Too many roadblocks and not enough documentation
+
 ## Discovery Phase
 We are currently in the discovery phase of the project. 
 Focus is currently on putting enough data into the database to ensure the GUI runs along with base functionality. This involves testing and commenting the code, understanding the db classes and entering proper data into the database. Much of the data is currently being fudged, so to speak.
